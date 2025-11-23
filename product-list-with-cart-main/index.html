@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Frontend Mentor | Product list with cart</title>
+  </head>
+  <body>
+    <section>
+      <div class="products-container">
+        <div class="product-flex">
+          <div class="product-lists-container">
+            <div class="product-header"><h1>Dessert</h1></div>
+            <div class="card-conatiner">
+              <div class="card-grid"></div>
+            </div>
+          </div>
+          <div class="cart-container">
+            <div class="cart-info">
+              <div class="cart-header">
+                Your Cart (<span class="cart-number">0</span>)
+              </div>
+              <div class="cart-items-conatiner">
+                <div class="cart-img-container">
+                  <img src="assets/images/illustration-empty-cart.svg" alt="" />
+                </div>
+                <p>Your added item will appper here</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="order-overlay">
+      <div class="order-container">
+        <div class="confirmation-data">
+          <div class="success-message">
+            <img src="assets/images/icon-order-confirmed.svg" alt="" />
+          </div>
+          <h1>Order Confirmed</h1>
+          <p>we hope you enjoy our food</p>
+          <div class="orders"></div>
+          <button>Start New Order</button>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
